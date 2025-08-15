@@ -1,0 +1,10 @@
+name = "legg"
+version = "0.1.0"
+defaultTargets = ["legg"]
+
+[[lean_lib]]
+name = "Legg"
+
+[[lean_exe]]
+name = "legg"
+root = "Main"
